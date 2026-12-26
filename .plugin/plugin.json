@@ -1,6 +1,6 @@
 {
   "name": "loomascale-metapixel",
-  "displayName": "Meta Pixel MCP by LoomaScale",
+  "displayName": "Meta Pixel | LoomaScale",
   "version": "1.0.29",
   "description": "Check Meta Pixel and Conversions API health: which pixels fire, browser vs server event counts, Event Match Quality and Meta's fixes. Read-only.",
   "author": {
